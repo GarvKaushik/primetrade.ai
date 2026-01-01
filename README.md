@@ -119,23 +119,23 @@ To scale this application for production:
 
 ---Frontend
 
-1.Use environment-specific API URLs
-2.Code splitting and lazy loading
-3.Deploy via CDN (Vercel / Netlify)
+- Use environment-specific API URLs
+- Code splitting and lazy loading
+- Deploy via CDN (Vercel / Netlify)
 
 ---Backend
 
-1.Deploy backend independently (AWS / Render / Railway)
-2.Use HTTPS and HttpOnly cookies for JWT
-3.Add rate limiting and request validation
-4.Implement role-based access control (RBAC)
+- Deploy backend independently (AWS / Render / Railway)
+- Use HTTPS and HttpOnly cookies for JWT
+- Add rate limiting and request validation
+- Implement role-based access control (RBAC)
 
 ---Infrastructure
 
-1.Dockerize services
-2.CI/CD pipelines
-3.Centralized logging & monitoring
-4.Database indexing and caching (Redis)
+- Dockerize services
+- CI/CD pipelines
+- Centralized logging & monitoring
+- Database indexing and caching (Redis)
 
 The project is modular and designed to scale with minimal refactoring.
 
